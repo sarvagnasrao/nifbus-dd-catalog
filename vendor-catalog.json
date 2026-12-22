@@ -315,27 +315,6 @@
       "ddFiles": [], "models": [],
       "listedSize": "69 KB",
       "terms": "yokogawa"
-    },
-    {
-      "type": "yokogawa-library", "vendorId": "abb",
-      "product": "264DS Differential pressure transmitter (DEV/DD 02/01), from Yokogawa's library",
-      "deviceName": "264DS Differential pressure transmitter",
-      "pageUrl": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev2/",
-      "zipUrl": "https://web-material3.yokogawa.com/fbs-264ds-0201.zip",
-      "ddFiles": [], "deviceType": "0004", "models": ["264DS"],
-      "size": 91122, "etag": "\"d33693b58a5affb521e832491a6c7455\"", "lastModified": "Sat, 11 Apr 2020 06:53:20 GMT",
-      "terms": "yokogawa", "learnTarget": "abb|264DS|0004|02/01"
-    },
-    {
-      "type": "yokogawa-library", "vendorId": "rosemount",
-      "product": "Rosemount MultiVariable transmitter, device type 3151 (DEV/DD 01/01), from Yokogawa's library",
-      "deviceName": "3051S MultiVariable transmitter",
-      "pageUrl": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-3051s-multivariable-transmitter-multivariable-transmitter/",
-      "zipUrl": "https://web-material3.yokogawa.com/fbs-3051SMV-3151-0101.zip",
-      "ddFiles": [], "deviceType": "3151", "models": ["SMV", "S MultiVariable"],
-      "notes": "product and models leave out \"3051S\" on purpose: the app matches parts of names, and a search for the plain 3051S (device type 3051) must not get this package.",
-      "size": 337209, "etag": "\"6d3e7de16c4768ef305339929dfcfdaa\"", "lastModified": "Sat, 11 Apr 2020 06:53:18 GMT",
-      "terms": "yokogawa", "learnTarget": "rosemount|3051S MultiVariable|3151|01/01"
     }
   ],
   "terms": [
