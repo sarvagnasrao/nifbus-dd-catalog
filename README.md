@@ -21,11 +21,11 @@ app release.
   app: **an online catalog can never add hosts**. A new host needs a new app release.
 - Rejected entries and files are written to the app's log; the app falls back as above.
 
-## File format (version 4)
+## File format (version 5)
 
 ```json
 {
-  "version": 4,
+  "version": 5,
   "checked": "2026-12-22",
   "updated": "2026-12-22",
   "entries": [
@@ -42,7 +42,9 @@ app release.
       "models": ["STT850"],                // words a model search matches
       "sha256": "…64 hex…",                // optional: when set, the download must match it
       "size": 1450145,                     // optional, bytes
-      "terms": "yokogawa"                  // optional key into "terms": the user must agree first
+      "terms": "yokogawa",                 // optional key into "terms": the user must agree first
+      "learnTarget": "abb|264DS|0004|02/01", // optional: the learnTargets device this link is for
+      "foundBy": "pattern"                 // optional: guessed from Yokogawa's file naming and answered 200 (see below)
     }
   ],
   "terms": [ { "key": "…", "title": "…", "summary": "…", "linkText": "…", "url": "https://…", "checkbox": "…", "button": "I agree" } ],
@@ -53,6 +55,10 @@ app release.
 ```
 
 (The comments above are for reading only; JSON has no comments.)
+
+`learnTargets` are other vendors' devices in Yokogawa's library. `"notFound": true` marks one whose library page no longer
+exists (its old address is kept as `deadPage`): the app then offers "Find in library" for it straight away. A `learn` rule's
+`linkText` is matched as part of the link's text; `*` and extra spaces do not count.
 
 ## How to update it
 
@@ -83,6 +89,19 @@ You need PowerShell 7.
    folder names or the `.cff`) and `ddFiles`. A zip without DD files is dropped. Packages of companies you did not
    agree for are skipped. It refuses to run with redirected input.
 4. Fix or remove dead entries by hand, read the diff, then commit and push.
+
+### Pattern probe
+
+```powershell
+./tools/update-catalog.ps1 -ProbeYokogawaPattern
+```
+
+One of Yokogawa's copies of other vendors' packages is named `fbs-264ds-0201.zip` (model, DEV_REV, DD_REV). For every learn target without a
+link the probe asks for at most four likely names with a HEAD request: nothing is downloaded, at most one request per
+second, and it stops at the first 403, 429 or bot check. Hits are saved for the target's own company with
+`"foundBy": "pattern"` and Yokogawa's terms. The app still checks the manufacturer ID inside every such package.
+
+First run, 22 Dec 2026: the site answered 403 to the first name (`fbs-264ds-0101.zip`), so the probe stopped with no hits.
 
 The tool never reads or scrapes vendor web pages and never gets past bot checks, sign-ins or vendor terms.
 `-Delay` sets the pause between requests to one host (default 1 s).

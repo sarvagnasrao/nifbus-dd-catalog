@@ -207,7 +207,8 @@
       "description": "Differential pressure transmitter",
       "deviceType": "0004",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev1/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev1/"
     },
     {
       "company": "ABB",
@@ -231,7 +232,8 @@
       "description": "Pressure transmitter",
       "deviceType": "0089",
       "devDdRev": "02/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-265ds-pressure-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-265ds-pressure-transmitter/"
     },
     {
       "company": "ABB",

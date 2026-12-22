@@ -332,7 +332,7 @@
     {
       "vendorId": "yokogawa", "alsoVendors": ["fuji"], "type": "yokogawa-library",
       "pageHosts": ["www.yokogawa.com"], "pathContains": "/library/",
-      "linkText": "Agree & Download", "terms": "yokogawa"
+      "linkText": "& Download", "terms": "yokogawa"
     }
   ],
   "allowedHosts": [
@@ -347,10 +347,10 @@
   "checkPageTitles": ["Just a moment", "Attention Required", "Access Denied", "Request Rejected"],
   "learnTargetsSource": "https://web-material3.yokogawa.com/1/6648/files/List_of_HIST_Completed_Devices.pdf",
   "learnTargets": [
-    { "vendorId": "abb", "model": "264DS", "description": "Differential pressure transmitter", "deviceType": "0004", "devDdRev": "01/01", "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev1/" },
+    { "vendorId": "abb", "model": "264DS", "description": "Differential pressure transmitter", "deviceType": "0004", "devDdRev": "01/01", "notFound": true, "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev1/" },
     { "vendorId": "abb", "model": "264DS", "description": "Differential pressure transmitter", "deviceType": "0004", "devDdRev": "02/01", "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev2/" },
     { "vendorId": "abb", "model": "264IB", "description": "Multivariable field indicator", "deviceType": "0006", "devDdRev": "01/01" },
-    { "vendorId": "abb", "model": "265DS", "description": "Pressure transmitter", "deviceType": "0089", "devDdRev": "02/01", "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-265ds-pressure-transmitter/" },
+    { "vendorId": "abb", "model": "265DS", "description": "Pressure transmitter", "deviceType": "0089", "devDdRev": "02/01", "notFound": true, "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-265ds-pressure-transmitter/" },
     { "vendorId": "abb", "model": "267CS", "description": "Multivariable pressure transmitter", "deviceType": "008A", "devDdRev": "02/01", "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-267cs-multivariable-pressure-transmitter/" },
     { "vendorId": "abb", "model": "2600T Model 266 P-dP", "description": "Pressure transmitter", "deviceType": "0007", "devDdRev": "01/01" },
     { "vendorId": "abb", "model": "2600T Model 266 P-dP", "description": "Pressure transmitter (enhanced DD)", "deviceType": "0007", "devDdRev": "02/03" },

@@ -17,12 +17,21 @@
     5. Downloads each package that lacks details and fills in sha256, size, the manufacturer ID and device type(s) read
        from the DD files inside, and the DD file list. A zip with no DD files is dropped from the catalog.
 
-    The tool only requests the zipUrl addresses in the catalog or in the merged files. It never reads or scrapes vendor
-    web pages, and never gets past a bot check, a sign-in or vendor terms.
+    With -ProbeYokogawaPattern (HEAD requests only, downloads nothing):
+    One of Yokogawa's copies of other vendors' packages is named fbs-264ds-0201.zip (model, DEV_REV, DD_REV). For every
+    learnTarget without a link, at most four likely names are asked for, at most one request per second. The probe stops
+    at the first 403, 429 or bot check, and is not repeated. A hit is saved for the target's own company with
+    "foundBy": "pattern" and Yokogawa's terms. A name can be a wrong guess: the app checks the manufacturer ID inside
+    every such package after download and skips it when it is not the company's.
+
+    The tool only requests the zipUrl addresses in the catalog or in the merged files, and the probe's names on
+    Yokogawa's own file host. It never reads or scrapes vendor web pages, and never gets past a bot check, a sign-in or
+    vendor terms.
 
 .EXAMPLE
     ./tools/update-catalog.ps1
     ./tools/update-catalog.ps1 -Merge ~/Downloads/vendor-catalog.local.json
+    ./tools/update-catalog.ps1 -ProbeYokogawaPattern
     ./tools/update-catalog.ps1 -FillDetails -AcceptTermsFor Yokogawa
 #>
 [CmdletBinding()]
@@ -39,6 +48,9 @@ param(
     # Companies whose software terms you will read and agree to (for example Yokogawa). Their packages are skipped otherwise.
     [string[]] $AcceptTermsFor = @(),
 
+    # Try likely file names for the learnTargets on Yokogawa's file host (HEAD only; stops at the first 403/429).
+    [switch] $ProbeYokogawaPattern,
+
     # Seconds between requests to the same host (be polite).
     [double] $Delay = 1.0
 )
@@ -47,7 +59,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
 
-$UserAgent = 'NIFBUS-DD-Installer-catalog-tool/1.1 (+catalog maintenance)'
+$UserAgent = 'NIFBUS-DD-Installer-catalog-tool/1.2 (+catalog maintenance)'
 $AllowedTypes = @('.ffo', '.sym', '.ff5', '.sy5', '.cff', '.zip')
 $DdTypes = @('.ffo', '.sym', '.ff5', '.sy5', '.cff')
 $lastByHost = @{}
@@ -76,11 +88,44 @@ function Get-Head([string] $url) {
         $r = Invoke-WebRequest -Uri $url -Method Head -UserAgent $UserAgent -MaximumRedirection 5 -TimeoutSec 20 -SkipHttpErrorCheck
         $blocked = $r.Headers.ContainsKey('cf-mitigated') -or $r.Headers.ContainsKey('x-amzn-waf-action')
         $len = if ($r.Headers.ContainsKey('Content-Length')) { [long] ($r.Headers['Content-Length'] | Select-Object -First 1) } else { $null }
-        return [pscustomobject]@{ Status = [int] $r.StatusCode; Blocked = $blocked; Length = $len; Error = $null }
+        $first = { param($name) if ($r.Headers.ContainsKey($name)) { [string] ($r.Headers[$name] | Select-Object -First 1) } else { $null } }
+        return [pscustomobject]@{ Status = [int] $r.StatusCode; Blocked = $blocked; Length = $len; Error = $null
+            ETag = (& $first 'ETag'); LastModified = (& $first 'Last-Modified'); ContentType = (& $first 'Content-Type') }
     }
     catch {
-        return [pscustomobject]@{ Status = 0; Blocked = $false; Length = $null; Error = $_.Exception.Message }
+        return [pscustomobject]@{ Status = 0; Blocked = $false; Length = $null; Error = $_.Exception.Message; ETag = $null; LastModified = $null; ContentType = $null }
     }
+}
+
+# At most four likely names for a model in fbs-<model>-<DEV_REV><DD_REV>.zip: separators removed, separators as "-", and
+# the first word (and what stands before a slash in it) without its suffix.
+function Get-PatternNames([string] $model, [string] $devDdRev) {
+    $rev = $devDdRev -replace '[^0-9A-Fa-f]', ''
+    if ($rev.Length -ne 4) { return @() }
+    $m = $model.ToLowerInvariant()
+    $word = ($m -split '\s+')[0]
+    $names = @(
+        ($m -replace '[\s/()\[\]]+', ''),
+        (($m -replace '[\s/()\[\]]+', '-') -replace '-{2,}', '-').Trim('-'),
+        ($word -replace '[/()\[\]]+', ''),
+        (($word -split '[/(\[]')[0])
+    ) | Where-Object { $_ -match '^[a-z0-9][a-z0-9.\-]*$' } | Select-Object -Unique -First 4
+    return @($names | ForEach-Object { "fbs-$_-$rev.zip" })
+}
+
+# One line per entry, term, target ..., so a change to one device is a one-line diff.
+function ConvertTo-CatalogJson($data) {
+    $parts = foreach ($key in $data.Keys) {
+        $value = $data[$key]
+        $isList = $value -is [Collections.IEnumerable] -and $value -isnot [string] -and $value -isnot [Collections.IDictionary]
+        if ($isList -and @($value).Count -gt 0 -and @($value)[0] -is [Collections.IDictionary]) {
+            $rows = foreach ($v in $value) { '    ' + ($v | ConvertTo-Json -Depth 20 -Compress) }
+            '  ' + (ConvertTo-Json $key) + ": [`n" + ($rows -join ",`n") + "`n  ]"
+        }
+        elseif ($isList) { '  ' + (ConvertTo-Json $key) + ': ' + (ConvertTo-Json @($value) -Compress) }
+        else { '  ' + (ConvertTo-Json $key) + ': ' + (ConvertTo-Json $value -Depth 20 -Compress) }
+    }
+    return "{`n" + ($parts -join ",`n") + "`n}`n"
 }
 
 # DD files inside a zip (nested zips one level deep): names, and manufacturer ID / device type from the folder path
@@ -150,6 +195,66 @@ foreach ($file in $Merge) {
     }
 }
 
+# ---- 1b. Pattern probe on Yokogawa's file host (HEAD only) ----
+$probeStopped = $false
+$checkedNow = @{}
+if ($ProbeYokogawaPattern) {
+    $probeHost = 'web-material3.yokogawa.com'
+    if ($Delay -lt 1.0) { $Delay = 1.0 }  # never faster than one request per second
+    if ($hosts -notcontains $probeHost) { throw "$probeHost is not on allowedHosts." }
+    $probe = [ordered]@{}
+    $requests = 0; $asked = @{}
+    Write-Host 'Pattern probe (HEAD only):'
+    foreach ($t in @($data['learnTargets'])) {
+        $company = [string] $t['vendorId']
+        if (-not $probe.Contains($company)) { $probe[$company] = [pscustomobject]@{ Targets = 0; Hits = 0; Known = 0; NotAsked = 0 } }
+        $probe[$company].Targets++
+        $key = "$company|$($t['model'])|$($t['deviceType'])|$($t['devDdRev'])"
+        if ($entries | Where-Object { $_['learnTarget'] -eq $key }) { $probe[$company].Known++; continue }
+        if ($probeStopped) { $probe[$company].NotAsked++; continue }
+        foreach ($name in (Get-PatternNames $t['model'] $t['devDdRev'])) {
+            $url = "https://$probeHost/$name"
+            if ($asked.ContainsKey($url)) { continue }  # the same name for two targets: the first one keeps it
+            $asked[$url] = $true
+            if ($entries | Where-Object { [string]::Equals([string] $_['zipUrl'], $url, [StringComparison]::OrdinalIgnoreCase) }) { break }
+            $h = Get-Head $url
+            $requests++
+            if ($h.Blocked -or $h.Status -in 403, 429) {
+                $probeStopped = $true
+                Write-Warning "Probe stopped at $url (HTTP $($h.Status)$(if ($h.Blocked) { ', bot check' })). Nothing is retried."
+                break
+            }
+            Write-Host ("  {0,-4} {1} · {2}" -f $h.Status, $company, $name)
+            if ($h.Status -ne 200 -or -not $h.Length -or ([string] $h.ContentType) -match 'text/html') { continue }
+            $label = "$($t['model'])$(if ($t['description']) { ' ' + $t['description'] })"
+            $e = [ordered]@{
+                type = 'yokogawa-library'; vendorId = $company
+                product = "$label (DEV/DD $($t['devDdRev'])), from Yokogawa's library"; deviceName = $label
+            }
+            if ($t['libraryPage'] -and -not $t['notFound']) { $e['pageUrl'] = $t['libraryPage'] }
+            $e['zipUrl'] = $url
+            $e['ddFiles'] = @()
+            if ($t['deviceType']) { $e['deviceType'] = $t['deviceType'] }
+            $e['models'] = @($t['model'])
+            $e['size'] = $h.Length
+            if ($h.ETag) { $e['etag'] = $h.ETag }
+            if ($h.LastModified) { $e['lastModified'] = $h.LastModified }
+            $e['terms'] = 'yokogawa'; $e['learnTarget'] = $key; $e['foundBy'] = 'pattern'
+            $entries.Add($e)
+            $checkedNow[$url] = $true
+            $probe[$company].Hits++
+            $changed = $true
+            break
+        }
+    }
+    Write-Host ''
+    Write-Host "Pattern probe: $requests HEAD requests$(if ($probeStopped) { ', STOPPED early by the site' })"
+    foreach ($company in $probe.Keys) {
+        $p = $probe[$company]
+        Write-Host ("  {0,-10} {1} hits of {2} targets ({3} already known, {4} not asked)" -f $company, $p.Hits, $p.Targets, $p.Known, $p.NotAsked)
+    }
+}
+
 # ---- 2. HEAD every link ----
 $dead = @()
 Write-Host ''
@@ -159,6 +264,8 @@ foreach ($e in $entries) {
     $name = if ($e['deviceName']) { $e['deviceName'] } else { $e['product'] }
     $problem = Test-Link $url $hosts
     if ($problem) { $dead += "$name — $url ($problem)"; $summary.Dead++; Write-Host "  REFUSED  $name ($problem)"; continue }
+    if ($checkedNow.ContainsKey($url)) { $summary.Ok++; continue }  # answered 200 a moment ago
+    if ($probeStopped -and ([uri] $url).Host -eq 'web-material3.yokogawa.com') { Write-Host "  NOT ASKED $name (the site stopped the probe)"; continue }
     $h = Get-Head $url
     if ($h.Blocked) { $dead += "$name — $url (bot check: open it in a browser yourself)"; $summary.Blocked++; Write-Host "  BLOCKED  $name"; continue }
     if ($h.Status -eq 200) { $summary.Ok++; Write-Host ("  200      {0}{1}" -f $name, $(if ($h.Length) { " · $($h.Length) bytes" } else { '' })); continue }
@@ -238,8 +345,8 @@ if ($FillDetails) {
 if ($changed) {
     $data['entries'] = $entries
     $data['updated'] = (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd')
-    $json = ($data | ConvertTo-Json -Depth 20) -replace "`r`n", "`n"
-    [IO.File]::WriteAllText($catalogPath, $json + "`n", [Text.UTF8Encoding]::new($false))
+    $json = (ConvertTo-CatalogJson $data) -replace "`r`n", "`n"
+    [IO.File]::WriteAllText($catalogPath, $json, [Text.UTF8Encoding]::new($false))
 }
 
 # ---- Summary ----
