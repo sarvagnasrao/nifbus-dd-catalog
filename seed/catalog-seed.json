@@ -187,7 +187,7 @@
     },
     {
       "company": "Yokogawa",
-      "device": "AV550G averaging converter (FOUNDATION fieldbus not confirmed)",
+      "device": "AV550G averaging converter",
       "url": "https://web-material3.yokogawa.com/Averaging_AV550G-F_DDCF_00.zip",
       "listedSize": "91 KB",
       "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-averaging-analyzer-av550g/"
@@ -241,7 +241,8 @@
       "description": "Multivariable pressure transmitter",
       "deviceType": "008A",
       "devDdRev": "02/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-267cs-multivariable-pressure-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-267cs-multivariable-pressure-transmitter/"
     },
     {
       "company": "ABB",
@@ -337,7 +338,8 @@
       "description": "Temperature transmitter",
       "deviceType": "001E",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-tf02-extf202-ex-temperature-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-tf02-extf202-ex-temperature-transmitter/"
     },
     {
       "company": "ABB",
@@ -361,7 +363,8 @@
       "description": "Temperature transmitter (enhanced DD)",
       "deviceType": "001F",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-ttx300-temperature-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-ttx300-temperature-transmitter/"
     },
     {
       "company": "ABB",
@@ -393,7 +396,8 @@
       "description": "Pressure transmitter",
       "deviceType": "2051",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2051-pressure-transmitter-rev1/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2051-pressure-transmitter-rev1/"
     },
     {
       "company": "Rosemount",
@@ -401,7 +405,8 @@
       "description": "Pressure transmitter",
       "deviceType": "2051",
       "devDdRev": "02/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2051-pressure-transmitter-rev2/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2051-pressure-transmitter-rev2/"
     },
     {
       "company": "Rosemount",
@@ -417,7 +422,8 @@
       "description": "Graphic field display",
       "deviceType": "2230",
       "devDdRev": "03/03",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2230-graphic-field-display/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2230-graphic-field-display/"
     },
     {
       "company": "Rosemount",
@@ -433,7 +439,8 @@
       "description": "Pressure transmitter",
       "deviceType": "3051",
       "devDdRev": "08/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3051c-pressure-transmitter-rev8"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3051c-pressure-transmitter-rev8"
     },
     {
       "company": "Rosemount",
@@ -441,7 +448,8 @@
       "description": "Pressure transmitter",
       "deviceType": "3051",
       "devDdRev": "14/02",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3051s-pressure-transmitter-rev14"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3051s-pressure-transmitter-rev14"
     },
     {
       "company": "Rosemount",
@@ -473,7 +481,8 @@
       "description": "Pressure transmitter",
       "deviceType": "3095",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3095-pressure-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3095-pressure-transmitter/"
     },
     {
       "company": "Rosemount",
@@ -481,7 +490,8 @@
       "description": "Temperature transmitter",
       "deviceType": "3244",
       "devDdRev": "05/02",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3244mv-temperature-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3244mv-temperature-transmitter/"
     },
     {
       "company": "Rosemount",
@@ -609,7 +619,8 @@
       "description": "Radar level transmitter",
       "deviceType": "5900",
       "devDdRev": "02/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-5900-radar-level-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-5900-radar-level-transmitter/"
     },
     {
       "company": "Rosemount",
@@ -617,7 +628,8 @@
       "description": "Radar level transmitter",
       "deviceType": "5900",
       "devDdRev": "03/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-5900s-radar-level-transmitter-devrev03ddrev01"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-5900s-radar-level-transmitter-devrev03ddrev01"
     },
     {
       "company": "Rosemount",
@@ -665,7 +677,8 @@
       "description": "Discrete IO",
       "deviceType": "848D",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-848l-discrete-io/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-848l-discrete-io/"
     },
     {
       "company": "Rosemount",
@@ -713,7 +726,8 @@
       "description": "Magnetic flow transmitter",
       "deviceType": "8732",
       "devDdRev": "02/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-8732e-magnetic-flow-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-8732e-magnetic-flow-transmitter/"
     },
     {
       "company": "Rosemount",
@@ -1001,7 +1015,8 @@
       "description": "Pressure transmitter",
       "deviceType": "0033",
       "devDdRev": "01/01",
-      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/fuji-electric-corporation-fcx-aiii-series-pressure-transmitter/"
+      "notFound": true,
+      "deadPage": "https://www.yokogawa.com/library/documents-downloads/software/fuji-electric-corporation-fcx-aiii-series-pressure-transmitter/"
     },
     {
       "company": "Fuji Electric",
