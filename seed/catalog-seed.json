@@ -1,0 +1,1093 @@
+{
+  "_about": "Seed for the online catalog. Researched 22 Dec 2026 from yokogawa.com library pages and Yokogawa's 'List of HIST Completed Devices' (updated 6 Nov 2026). Every Yokogawa download needs the Yokogawa software agreement first. Rosemount/Fisher devices are listed by Yokogawa under Emerson Automation Solutions.",
+  "source": "https://web-material3.yokogawa.com/1/6648/files/List_of_HIST_Completed_Devices.pdf",
+  "terms": "Yokogawa software agreement (shown on every yokogawa.com library download page); downloading means accepting it.",
+  "direct": [
+    {
+      "company": "Yokogawa",
+      "device": "EJX-A series pressure transmitter (except EJX910A/930A)",
+      "url": "https://web-material3.yokogawa.com/1/6559/files/EJX_F10.zip",
+      "listedSize": "1.1 MB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-dpharp-ejx-pressure-transmitter-except-ejx910a/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "EJA-E series pressure transmitter",
+      "url": "https://web-material3.yokogawa.com/1/6561/files/EJA_NEXT_F04.zip",
+      "listedSize": "750 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-dpharp-eja-e-pressure-transmitter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "EJX910A/EJX930A multivariable transmitter",
+      "url": "https://web-material3.yokogawa.com/DP_EJX-MV_F02.zip",
+      "listedSize": "245 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-dpharp-ejx910a-and-ejx930a-multivariable-transmitter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ROTAMASS Total Insight Coriolis flowmeter",
+      "url": "https://web-material3.yokogawa.com/1/28790/files/ROTAMASS_TI_F02.zip",
+      "listedSize": "459 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/fieldbus-ddcf-file-rotamass-total-insight-coriolis-mass-flow-meter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ADMAG AXG magnetic flowmeter",
+      "url": "https://web-material3.yokogawa.com/1/25463/files/AXG4A_F00.zip",
+      "listedSize": "441 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-admag-axg-magnetic-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ADMAG AXW magnetic flowmeter",
+      "url": "https://web-material3.yokogawa.com/1/25466/files/AXW4A_F00.zip",
+      "listedSize": "436 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-admag-axw-magnetic-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ADMAG AXF magnetic flowmeter (discontinued)",
+      "url": "https://web-material3.yokogawa.com/ADMAG_AXF_F03.zip",
+      "listedSize": "218 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-admag-axf-magnetic-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "digitalYEWFLO vortex flowmeter (discontinued)",
+      "url": "https://web-material3.yokogawa.com/digitalYEWFLO_F04.zip",
+      "listedSize": "95 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-digitalyewflo-vortex-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "digitalYEWFLO vortex flowmeter, software download (discontinued)",
+      "url": "https://web-material3.yokogawa.com/digitalYEWFLO_DL_F03.zip",
+      "listedSize": "123 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-digitalyewflo-vortex-flowmeter-with-software-download-function/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YTA610 temperature transmitter",
+      "url": "https://web-material3.yokogawa.com/1/9823/files/YTA610_F03.zip",
+      "listedSize": "397 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-yta610-temperature-transmitters/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YTA710 temperature transmitter",
+      "url": "https://web-material3.yokogawa.com/1/9824/files/YTA710_F01.zip",
+      "listedSize": "386 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-yta710-temperature-transmitters/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "EJA-A (old EJA) pressure transmitter (discontinued)",
+      "url": "https://web-material3.yokogawa.com/DP_EJA_F03.zip",
+      "listedSize": "109 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-dpharp-old-eja-pressure-transmitter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "EJA-A (old EJA), software download (discontinued)",
+      "url": "https://web-material3.yokogawa.com/DP_EJA_DL_F02.zip",
+      "listedSize": "73 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-dpharp-old-eja-pressure-transmitter-with-software-download-function/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ROTAMASS Coriolis flowmeter (ROTAMASS 3, discontinued)",
+      "url": "https://web-material3.yokogawa.com/ROTAMASS_Coriolis_DDFF_02.zip",
+      "listedSize": "207 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-rotamass-coriolis-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ADMAG AE magnetic flowmeter (discontinued)",
+      "url": "https://web-material3.yokogawa.com/ADMAG_AE_F02.zip",
+      "listedSize": "58 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-admag-ae-magnetic-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YEWFLO style E vortex flowmeter (discontinued)",
+      "url": "https://web-material3.yokogawa.com/YEWFLO_F02.zip",
+      "listedSize": "103 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-yewflo-style-e-vortex-flowmeter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YTA320 temperature transmitter (discontinued)",
+      "url": "https://web-material3.yokogawa.com/YTA_Temperature_Transmitters_F06.zip",
+      "listedSize": "265 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-yta320-temperature-transmitters/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "FVX110 fieldbus segment indicator (discontinued)",
+      "url": "https://web-material3.yokogawa.com/Fieldbus_FVX_F01.zip",
+      "listedSize": "135 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-fvx110-fieldbus-segment-indicator/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YVP110 valve positioner (discontinued)",
+      "url": "https://web-material3.yokogawa.com/YVP110_F08.zip",
+      "listedSize": "372 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-yvp110-advanced-valve-positioner/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YVP110 valve positioner, software download",
+      "url": "https://web-material3.yokogawa.com/YVP110_DL_F06.zip",
+      "listedSize": "347 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-yvp110-advanced-valve-positioner-with-software-download-function/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "YPK110 fieldbus-to-pneumatic converter",
+      "url": "https://web-material3.yokogawa.com/YPK110_F04.zip",
+      "listedSize": "197 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-fieldbus-ddcf-file-ypk110-fieldbus-to-pneumatic-converter/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "FLXA21 SC converter",
+      "url": "https://web-material3.yokogawa.com/FLXA21SC-F_DDCF_01.zip",
+      "listedSize": "549 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-sc-analyzer-flxa21/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "FLXA21 pH/ORP converter",
+      "url": "https://web-material3.yokogawa.com/FLXA21PH-F_DDCF_01.zip",
+      "listedSize": "550 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-phorp-aalyzer-flxa21/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "ISC202 ISC transmitter",
+      "url": "https://web-material3.yokogawa.com/ISC_ISC202-F_DDCF_00.zip",
+      "listedSize": "68 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-isc-transmitter-isc202/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "DO202 DO transmitter",
+      "url": "https://web-material3.yokogawa.com/DO_DO202-F_DDCF_00.zip",
+      "listedSize": "66 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-do-transmitter-do202/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "SC202 SC transmitter",
+      "url": "https://web-material3.yokogawa.com/SC_SC202-F_DDCF_00.zip",
+      "listedSize": "68 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-sc-transmitter-sc202/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "AV550G averaging converter (FOUNDATION fieldbus not confirmed)",
+      "url": "https://web-material3.yokogawa.com/Averaging_AV550G-F_DDCF_00.zip",
+      "listedSize": "91 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-averaging-analyzer-av550g/"
+    },
+    {
+      "company": "Yokogawa",
+      "device": "PH202 pH/ORP transmitter",
+      "url": "https://web-material3.yokogawa.com/phORP_PH202-F_DDCF_00.zip",
+      "listedSize": "69 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-phorp-transmitter-ph202/"
+    }
+  ],
+  "learnTargets": [
+    {
+      "company": "ABB",
+      "model": "264DS",
+      "description": "Differential pressure transmitter",
+      "deviceType": "0004",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev1/"
+    },
+    {
+      "company": "ABB",
+      "model": "264DS",
+      "description": "Differential pressure transmitter",
+      "deviceType": "0004",
+      "devDdRev": "02/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev2/"
+    },
+    {
+      "company": "ABB",
+      "model": "264IB",
+      "description": "Multivariable field indicator",
+      "deviceType": "0006",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "265DS",
+      "description": "Pressure transmitter",
+      "deviceType": "0089",
+      "devDdRev": "02/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-265ds-pressure-transmitter/"
+    },
+    {
+      "company": "ABB",
+      "model": "267CS",
+      "description": "Multivariable pressure transmitter",
+      "deviceType": "008A",
+      "devDdRev": "02/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-267cs-multivariable-pressure-transmitter/"
+    },
+    {
+      "company": "ABB",
+      "model": "2600T Model 266 P-dP",
+      "description": "Pressure transmitter",
+      "deviceType": "0007",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "2600T Model 266 P-dP",
+      "description": "Pressure transmitter (enhanced DD)",
+      "deviceType": "0007",
+      "devDdRev": "02/03",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "FCM2000",
+      "description": "Coriolis mass flowmeter",
+      "deviceType": "0018",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "ProcessMaster/HygienicMaster FEX300/FEX500",
+      "description": "Electromagnetic flowmeter",
+      "deviceType": "0124",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "FSM4000",
+      "description": "Magmeter",
+      "deviceType": "0017",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "FXE4000",
+      "description": "Magmeter",
+      "deviceType": "0016",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TB82EC",
+      "description": "Four-electrode conductivity transmitter",
+      "deviceType": "0051",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TB82PH",
+      "description": "pH/ORP/pION transmitter",
+      "deviceType": "0050",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TB82PH",
+      "description": "pH/ORP/pION transmitter",
+      "deviceType": "0050",
+      "devDdRev": "02/02",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TB82TC",
+      "description": "Toroidal conductivity transmitter",
+      "deviceType": "0053",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TB82TE",
+      "description": "Two-electrode conductivity transmitter",
+      "deviceType": "0052",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TF02(-Ex)/TF202(-Ex)",
+      "description": "Temperature transmitter",
+      "deviceType": "001E",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-tf02-extf202-ex-temperature-transmitter/"
+    },
+    {
+      "company": "ABB",
+      "model": "TRIO-WIRL VT40",
+      "description": "Vortex flowmeter",
+      "deviceType": "0015",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TRIO-WIRL FV4000/FS4000",
+      "description": "Vortex flowmeter",
+      "deviceType": "0015",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "TTX300",
+      "description": "Temperature transmitter (enhanced DD)",
+      "deviceType": "001F",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-ttx300-temperature-transmitter/"
+    },
+    {
+      "company": "ABB",
+      "model": "TZID-C120/220",
+      "description": "Valve positioner",
+      "deviceType": "0028",
+      "devDdRev": "02/02",
+      "libraryPage": null
+    },
+    {
+      "company": "ABB",
+      "model": "LMT100/200/300",
+      "description": "Magnetostrictive level transmitter",
+      "deviceType": "0096",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Magtech LTM-350FF",
+      "description": "Magnetostrictive level transmitter",
+      "deviceType": "0102",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "2051",
+      "description": "Pressure transmitter",
+      "deviceType": "2051",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2051-pressure-transmitter-rev1/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "2051",
+      "description": "Pressure transmitter",
+      "deviceType": "2051",
+      "devDdRev": "02/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2051-pressure-transmitter-rev2/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "2240",
+      "description": "16-input temperature transmitter",
+      "deviceType": "2240",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "2230",
+      "description": "Graphic field display",
+      "deviceType": "2230",
+      "devDdRev": "03/03",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-2230-graphic-field-display/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "3051C",
+      "description": "Pressure transmitter",
+      "deviceType": "3051",
+      "devDdRev": "07/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3051C",
+      "description": "Pressure transmitter",
+      "deviceType": "3051",
+      "devDdRev": "08/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3051c-pressure-transmitter-rev8"
+    },
+    {
+      "company": "Rosemount",
+      "model": "3051S",
+      "description": "Pressure transmitter",
+      "deviceType": "3051",
+      "devDdRev": "14/02",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3051s-pressure-transmitter-rev14"
+    },
+    {
+      "company": "Rosemount",
+      "model": "3051S",
+      "description": "Pressure transmitter",
+      "deviceType": "3051",
+      "devDdRev": "17/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3051S",
+      "description": "Pressure transmitter",
+      "deviceType": "3051",
+      "devDdRev": "18/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3051S MultiVariable",
+      "description": "Multivariable transmitter",
+      "deviceType": "3151",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-3051s-multivariable-transmitter-multivariable-transmitter/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "3095",
+      "description": "Pressure transmitter",
+      "deviceType": "3095",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3095-pressure-transmitter/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "3244MV",
+      "description": "Temperature transmitter",
+      "deviceType": "3244",
+      "devDdRev": "05/02",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-3244mv-temperature-transmitter/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "3144P",
+      "description": "Temperature transmitter",
+      "deviceType": "3144",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3144P",
+      "description": "Temperature transmitter",
+      "deviceType": "3144",
+      "devDdRev": "01/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3144P",
+      "description": "Temperature transmitter",
+      "deviceType": "3144",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3144P",
+      "description": "Temperature transmitter",
+      "deviceType": "3144",
+      "devDdRev": "03/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "3900",
+      "description": "Radar level transmitter",
+      "deviceType": "3900",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5300 Series",
+      "description": "Guided wave radar",
+      "deviceType": "5300",
+      "devDdRev": "01/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5300 Series",
+      "description": "Guided wave radar",
+      "deviceType": "5300",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5300 Series",
+      "description": "Guided wave radar",
+      "deviceType": "5300",
+      "devDdRev": "03/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5300 Series",
+      "description": "Guided wave radar",
+      "deviceType": "5300",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5300 Series",
+      "description": "Guided wave radar",
+      "deviceType": "5300",
+      "devDdRev": "04/05",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5400 Series",
+      "description": "Radar level transmitter",
+      "deviceType": "5400",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5400 Series",
+      "description": "Radar level transmitter",
+      "deviceType": "5400",
+      "devDdRev": "03/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5400 Series",
+      "description": "Radar level transmitter",
+      "deviceType": "5400",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5408",
+      "description": "Level transmitter",
+      "deviceType": "5408",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5600",
+      "description": "Radar level transmitter",
+      "deviceType": "5600",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5900",
+      "description": "Radar level transmitter",
+      "deviceType": "5900",
+      "devDdRev": "02/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-5900-radar-level-transmitter/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "5900",
+      "description": "Radar level transmitter",
+      "deviceType": "5900",
+      "devDdRev": "03/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-5900s-radar-level-transmitter-devrev03ddrev01"
+    },
+    {
+      "company": "Rosemount",
+      "model": "644",
+      "description": "Temperature transmitter",
+      "deviceType": "0644",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "644",
+      "description": "Temperature transmitter",
+      "deviceType": "0644",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "752",
+      "description": "Remote indicator",
+      "deviceType": "0752",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "752",
+      "description": "Remote indicator",
+      "deviceType": "0752",
+      "devDdRev": "03/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "752",
+      "description": "Remote indicator",
+      "deviceType": "0752",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "848L",
+      "description": "Discrete IO",
+      "deviceType": "848D",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-848l-discrete-io/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "848T",
+      "description": "Eight-input temperature transmitter",
+      "deviceType": "0848",
+      "devDdRev": "04/09",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "848T",
+      "description": "Eight-input temperature transmitter",
+      "deviceType": "0848",
+      "devDdRev": "05/04",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "848T",
+      "description": "Eight-input temperature transmitter",
+      "deviceType": "0848",
+      "devDdRev": "06/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "848T",
+      "description": "Temperature transmitter",
+      "deviceType": "0848",
+      "devDdRev": "07/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "848T",
+      "description": "Temperature transmitter",
+      "deviceType": "0848",
+      "devDdRev": "08/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8732E",
+      "description": "Magnetic flow transmitter",
+      "deviceType": "8732",
+      "devDdRev": "02/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-inc-8732e-magnetic-flow-transmitter/"
+    },
+    {
+      "company": "Rosemount",
+      "model": "8732E",
+      "description": "Magnetic flow transmitter",
+      "deviceType": "8732",
+      "devDdRev": "03/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8742",
+      "description": "Mag flow meter",
+      "deviceType": "8742",
+      "devDdRev": "04/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8742",
+      "description": "Mag flow meter",
+      "deviceType": "8742",
+      "devDdRev": "05/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8800",
+      "description": "Vortex flowmeter",
+      "deviceType": "8800",
+      "devDdRev": "04/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8800",
+      "description": "Vortex flowmeter",
+      "deviceType": "8800",
+      "devDdRev": "05/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8800",
+      "description": "Vortex flowmeter",
+      "deviceType": "8800",
+      "devDdRev": "07/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8800",
+      "description": "Vortex flowmeter",
+      "deviceType": "8800",
+      "devDdRev": "09/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "8800",
+      "description": "Vortex flowmeter",
+      "deviceType": "8800",
+      "devDdRev": "10/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "2240S",
+      "description": "Multi-input temperature transmitter",
+      "deviceType": "2240",
+      "devDdRev": "03/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "700XA",
+      "description": "Gas chromatograph",
+      "deviceType": "2001",
+      "devDdRev": "01/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "1500XA",
+      "description": "Gas chromatograph",
+      "deviceType": "2002",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5081-A-FF",
+      "description": "Amperometric transmitter",
+      "deviceType": "4083",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5081C/T",
+      "description": "Conductivity transmitter",
+      "deviceType": "4084",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5081-C/T-FF",
+      "description": "Conductivity transmitter",
+      "deviceType": "4084",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5081pH/ORP",
+      "description": "pH/ORP transmitter",
+      "deviceType": "4085",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5081-P-FF",
+      "description": "pH/ORP transmitter",
+      "deviceType": "4085",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "5081-P-FF",
+      "description": "pH/ORP transmitter",
+      "deviceType": "4085",
+      "devDdRev": "03/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Oxymitter 5000",
+      "description": "Oxygen transmitter",
+      "deviceType": "4000",
+      "devDdRev": "03/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Oxymitter 5000",
+      "description": "Oxygen transmitter",
+      "deviceType": "4000",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "MLT Analyzer",
+      "description": "Multi-component gas analyzer",
+      "deviceType": "1100",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "1066-CT-FF",
+      "description": "Conductivity transmitter",
+      "deviceType": "4091",
+      "devDdRev": "01/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "1066-P-FF",
+      "description": "pH/ORP transmitter",
+      "deviceType": "4089",
+      "devDdRev": "01/05",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "1066-DO-CL-OZ-FF",
+      "description": "Oxygen/chlorine/ozone transmitter",
+      "deviceType": "4090",
+      "devDdRev": "01/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DLC3020F",
+      "description": "Digital level controller",
+      "deviceType": "3020",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DLC3020F",
+      "description": "Digital level controller",
+      "deviceType": "3020",
+      "devDdRev": "01/05",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC5000F-SC",
+      "description": "Digital valve controller",
+      "deviceType": "5420",
+      "devDdRev": "08/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC5000F-SC",
+      "description": "Digital valve controller",
+      "deviceType": "5420",
+      "devDdRev": "09/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6000F (SW 1.0.7.2.1)",
+      "description": "Digital valve controller",
+      "deviceType": "4601",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6000F (SW 1.3.2.2.2)",
+      "description": "Digital valve controller",
+      "deviceType": "4601",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6000F (SW 1.4.6.2.2)",
+      "description": "Digital valve controller",
+      "deviceType": "4601",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6000F (SW 1.5.18.2.2)",
+      "description": "Digital valve controller",
+      "deviceType": "4601",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6000F (SW 1.5.19.2.2)",
+      "description": "Digital valve controller",
+      "deviceType": "4601",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6200F/DVC6000F",
+      "description": "Digital valve controller",
+      "deviceType": "4602",
+      "devDdRev": "02/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Rosemount",
+      "model": "Fisher DVC6200f/DVC6000f",
+      "description": "Digital valve controller",
+      "deviceType": "4602",
+      "devDdRev": "04/03",
+      "libraryPage": null
+    },
+    {
+      "company": "Fuji Electric",
+      "model": "FCX-A2",
+      "description": "Pressure transmitter",
+      "deviceType": "0032",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Fuji Electric",
+      "model": "FCX-AIII Series",
+      "description": "Pressure transmitter",
+      "deviceType": "0033",
+      "devDdRev": "01/01",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/fuji-electric-corporation-fcx-aiii-series-pressure-transmitter/"
+    },
+    {
+      "company": "Fuji Electric",
+      "model": "FFX-P",
+      "description": "Fiber optic pressure transmitter",
+      "deviceType": "0001",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "SmartLine ST700",
+      "description": "Pressure transmitter",
+      "deviceType": "0004",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "SmartLine ST700",
+      "description": "Pressure transmitter",
+      "deviceType": "0004",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "SmartLine ST800",
+      "description": "Pressure transmitter",
+      "deviceType": "0003",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "SmartLine ST800",
+      "description": "Pressure transmitter",
+      "deviceType": "0003",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "ST3000FF",
+      "description": "Pressure transmitter",
+      "deviceType": "0002",
+      "devDdRev": "09/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "STT35F",
+      "description": "Temperature transmitter",
+      "deviceType": "0101",
+      "devDdRev": "04/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "SmartLine STT850",
+      "description": "Temperature transmitter",
+      "deviceType": "0006",
+      "devDdRev": "01/02",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "STT650",
+      "description": "Temperature transmitter",
+      "deviceType": "0020",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "STT17F",
+      "description": "Temperature transmitter",
+      "deviceType": "1101",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    },
+    {
+      "company": "Honeywell",
+      "model": "SmartLine RMA803",
+      "description": "Remote indicator",
+      "deviceType": "0005",
+      "devDdRev": "01/01",
+      "libraryPage": null
+    }
+  ]
+}
