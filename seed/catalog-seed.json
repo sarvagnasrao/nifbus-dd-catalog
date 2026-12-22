@@ -198,6 +198,20 @@
       "url": "https://web-material3.yokogawa.com/phORP_PH202-F_DDCF_00.zip",
       "listedSize": "69 KB",
       "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/yokogawa-phorp-transmitter-ph202/"
+    },
+    {
+      "company": "ABB",
+      "device": "264DS differential pressure transmitter Rev.2",
+      "url": "https://web-material3.yokogawa.com/fbs-264ds-0201.zip",
+      "listedSize": "89 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/abb-264ds-differential-pressure-transmitter-rev2/"
+    },
+    {
+      "company": "Rosemount",
+      "device": "3051S MultiVariable transmitter Rev.1",
+      "url": "https://web-material3.yokogawa.com/fbs-3051SMV-3151-0101.zip",
+      "listedSize": "329 KB",
+      "libraryPage": "https://www.yokogawa.com/library/documents-downloads/software/rosemount-3051s-multivariable-transmitter-multivariable-transmitter/"
     }
   ],
   "learnTargets": [
