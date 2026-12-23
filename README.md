@@ -16,7 +16,8 @@ app release.
   app. The Dashboard says which one, and its `updated` date.
 - **Safety check.** The app rejects the whole file when it is not valid JSON, its `version` is not the one the app
   reads, or a terms link is not https. It rejects a single entry when its `zipUrl` is not https, its host is not on
-  the allow-list **built into the app**, or its file type is not `.ffo .sym .ff5 .sy5 .cff` or `.zip`. From any zip the app
+  the allow-list **built into the app**, or its file type is not `.ffo .sym .ff5 .sy5 .cff` or `.zip`
+  (an address without a file name in it needs `fileName`, a plain `.zip` name, and `sha256`; app 2.0.1 and later). From any zip the app
   reads and writes only DD/CFF files and ignores the rest; a zip without any DD file is rejected. This file's `allowedHosts` is ignored by the
   app: **an online catalog can never add hosts**. A new host needs a new app release.
 - Rejected entries and files are written to the app's log; the app falls back as above.
@@ -26,8 +27,8 @@ app release.
 ```json
 {
   "version": 5,
-  "checked": "2026-12-22",
-  "updated": "2026-12-22",
+  "checked": "2026-12-23",
+  "updated": "2026-12-23",
   "entries": [
     {
       "type": "honeywell-blob",            // source type in the app's sources.json, or "learned-download"
@@ -36,6 +37,7 @@ app release.
       "deviceName": "STT850 temperature transmitter", // optional, shorter name for lists
       "pageUrl": "https://…",              // optional product or library page (https)
       "zipUrl": "https://…/file.zip",      // the download itself (https, allowed host)
+      "fileName": "package.zip",           // only when zipUrl does not end in the file name (ABB); needs sha256
       "ddFiles": ["0101.ffo", "…"],        // DD/CFF names inside, when known
       "manufacturerId": "48574C",          // optional, 6 hex digits
       "deviceType": "0006",                // optional, 4 hex digits

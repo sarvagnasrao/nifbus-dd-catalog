@@ -73,11 +73,11 @@ function Wait-Turn([uri] $u) {
     $lastByHost[$u.Host] = Get-Date
 }
 
-function Test-Link([string] $url, $hosts) {
+function Test-Link([string] $url, $hosts, [string] $fileName = '') {
     $u = $null
     if (-not [uri]::TryCreate($url, [UriKind]::Absolute, [ref] $u) -or $u.Scheme -ne 'https') { return 'not https' }
     if ($hosts -notcontains $u.Host) { return "$($u.Host) is not on allowedHosts" }
-    $ext = [IO.Path]::GetExtension([uri]::UnescapeDataString($u.AbsolutePath)).ToLowerInvariant()
+    $ext = [IO.Path]::GetExtension($(if ($fileName) { $fileName } else { [uri]::UnescapeDataString($u.AbsolutePath) })).ToLowerInvariant()
     if ($AllowedTypes -notcontains $ext) { return "file type '$ext' is not allowed" }
     return $null
 }
@@ -262,8 +262,10 @@ Write-Host 'HEAD check:'
 foreach ($e in $entries) {
     $url = [string] $e['zipUrl']
     $name = if ($e['deviceName']) { $e['deviceName'] } else { $e['product'] }
-    $problem = Test-Link $url $hosts
+    $problem = Test-Link $url $hosts ([string] $e['fileName'])
     if ($problem) { $dead += "$name — $url ($problem)"; $summary.Dead++; Write-Host "  REFUSED  $name ($problem)"; continue }
+    if ($e['fileName'] -and -not $e['sha256'] -and -not $FillDetails) { $dead += "$name — $url (an entry with fileName needs its sha256)"; $summary.Dead++; Write-Host "  REFUSED  $name (no sha256)"; continue }
+    if ($e['fileName']) { Write-Host "  NOT ASKED $name (its server answers downloads only; the app checks the SHA-256)"; continue }
     if ($checkedNow.ContainsKey($url)) { $summary.Ok++; continue }  # answered 200 a moment ago
     if ($probeStopped -and ([uri] $url).Host -eq 'web-material3.yokogawa.com') { Write-Host "  NOT ASKED $name (the site stopped the probe)"; continue }
     $h = Get-Head $url
@@ -298,7 +300,7 @@ if ($FillDetails) {
         foreach ($e in $entries) {
             if ($e['sha256'] -and $e['size'] -and $e['manufacturerId'] -and @($e['ddFiles']).Count -gt 0) { continue }
             $url = [string] $e['zipUrl']
-            if (Test-Link $url $hosts) { continue }
+            if (Test-Link $url $hosts ([string] $e['fileName'])) { continue }
             if ($dead | Where-Object { $_.Contains(" — $url ") }) { continue }
             if ($e['terms'] -and -not $agreed[[string] $e['terms']]) {
                 Write-Host "Skipped (terms '$($e['terms'])' not agreed): $url"
@@ -310,7 +312,7 @@ if ($FillDetails) {
                 Invoke-WebRequest -Uri $url -UserAgent $UserAgent -OutFile $file -MaximumRedirection 5 -TimeoutSec 600
                 $e['sha256'] = (Get-FileHash $file -Algorithm SHA256).Hash.ToLowerInvariant()
                 $e['size'] = (Get-Item $file).Length
-                $info = if ($url.ToLowerInvariant().EndsWith('.zip')) { Read-DdInfo $file } else { [pscustomobject]@{ Names = @([IO.Path]::GetFileName(([uri] $url).AbsolutePath)); Ids = @(); Types = @() } }
+                $info = if ($e['fileName'] -or $url.ToLowerInvariant().EndsWith('.zip')) { Read-DdInfo $file } else { [pscustomobject]@{ Names = @([IO.Path]::GetFileName(([uri] $url).AbsolutePath)); Ids = @(); Types = @() } }
                 if ($info.Names.Count -eq 0) {
                     Write-Warning "No DD files in the zip, entry dropped: $url"
                     $drop += $e; $summary.Dropped++; $changed = $true
