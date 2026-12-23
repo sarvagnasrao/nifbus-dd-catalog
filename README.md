@@ -4,7 +4,7 @@
 
 This repository holds `vendor-catalog.json`, the list of FOUNDATION Fieldbus device description (DD) packages that
 **NI-FBUS DD Installer** can download directly from the device makers' own public file hosts. The app reads it at
-start-up and before every "Install all <Company> files", so a fix or a new package here reaches every PC without a new
+start-up and before an install, so a fix or a new package here reaches every PC without a new
 app release.
 
 ## How the app uses it
@@ -13,7 +13,7 @@ app release.
   shipped with.
 - On launch (with a 10 s timeout and `If-None-Match`) the app downloads the file, checks it and keeps a copy in
   `cache\catalog\vendor-catalog.json`. In use: the fresh download → the last good copy → the catalog shipped with the
-  app. The Dashboard says which one, and its `updated` date.
+  app. The app's log says which one, and its `updated` date.
 - **Safety check.** The app rejects the whole file when it is not valid JSON, its `version` is not the one the app
   reads, or a terms link is not https. It rejects a single entry when its `zipUrl` is not https, its host is not on
   the allow-list **built into the app**, or its file type is not `.ffo .sym .ff5 .sy5 .cff` or `.zip`
@@ -66,7 +66,8 @@ exists (its old address is kept as `deadPage`): the app then offers "Find in lib
 
 You need PowerShell 7.
 
-1. Collect learned links. On any PC with the app: **Settings → Downloads → Export learned links…** saves
+1. Collect learned links. On a PC with the app, set `"maintenanceTools": true` in `data\settings.json` and restart the app.
+   Then **Settings → Downloads → Export learned links…** saves
    `vendor-catalog.local.json`. Those are links the app saw while someone downloaded files in its built-in browser,
    checked with one request without cookies (so links that need a sign-in are never included).
 2. Run the tool from this folder (HEAD requests only; nothing is downloaded):

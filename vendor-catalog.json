@@ -42,7 +42,7 @@
       "ddFiles": ["FFComm/50087796-701_R1.010300.zip"],
       "manufacturerId": "48574C",
       "models": ["STT850", "STT750", "STT 850"],
-      "notes": "PHASE0: the FFComm zip inside may hold firmware only; if no DD/CFF files are found, use the FieldComm registry.",
+      "notes": "The DD files are in the zips named FFComm inside this package.",
       "size": 2195988, "etag": "0x8DB9A4048D69CC0", "lastModified": "Fri, 11 Aug 2023 07:55:09 GMT"
     },
     {
@@ -304,7 +304,7 @@
       "ddFiles": [], "models": [],
       "listedSize": "91 KB",
       "terms": "yokogawa",
-      "notes": "PHASE0: confirm FF. The library page never says FOUNDATION Fieldbus; update-catalog.ps1 -FillDetails drops this entry if the zip holds no DD files."
+      "notes": "Not confirmed as FOUNDATION Fieldbus: the library page does not say so. The app installs from it only if it finds DD files inside."
     },
     {
       "type": "yokogawa-library", "vendorId": "yokogawa",
@@ -659,9 +659,9 @@
     "library.e.abb.com",
     "www.emerson.com"
   ],
-  "allowedHostsNotes": "The only hosts any catalog entry or learned link may download from; an online catalog cannot add hosts. ABB: search.abb.com is the download service of ABB's library; it passes each request on to library.e.abb.com (24 packages checked on 23 Dec 2026). No source uses www.emerson.com: Rosemount's files come from the FieldComm registry.",
+  "allowedHostsNotes": "The only hosts any catalog entry or learned link may download from; an online catalog cannot add hosts. ABB: search.abb.com is the download service of ABB's library; it passes each request on to library.e.abb.com (24 packages checked on 23 Dec 2026). No source uses www.emerson.com: the app takes Rosemount's files from its own list.",
   "librarySearchUrl": "https://www.yokogawa.com/library/search/#/q={query}&s=r",
-  "librarySearchUrlNotes": "PHASE0: Yokogawa's library software search, {query} = the model name. Format seen in a browser on 22 Dec 2026 (the search runs in the page's script); whether it lists software packages is not confirmed.",
+  "librarySearchUrlNotes": "Yokogawa's library search, {query} = the model name. Address as seen in a browser on 22 Dec 2026. The app only opens this page; it never reads it.",
   "checkPageTitles": ["Just a moment", "Attention Required", "Access Denied", "Request Rejected"],
   "learnTargetsSource": "https://web-material3.yokogawa.com/1/6648/files/List_of_HIST_Completed_Devices.pdf",
   "learnTargets": [

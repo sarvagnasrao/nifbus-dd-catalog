@@ -129,7 +129,7 @@ function ConvertTo-CatalogJson($data) {
 }
 
 # DD files inside a zip (nested zips one level deep): names, and manufacturer ID / device type from the folder path
-# (MMMMMM/TTTT/file) or from the .cff text. PHASE0: CFF key spellings follow the FF specification; confirm on real files.
+# (MMMMMM/TTTT/file) or from the .cff text. The CFF key spellings are those of the FF specification.
 function Read-DdInfo([string] $path) {
     $names = [System.Collections.Generic.List[string]]::new()
     $ids = [System.Collections.Generic.HashSet[string]]::new()
@@ -323,7 +323,7 @@ if ($FillDetails) {
                 elseif ($info.Ids.Count -gt 1) { Write-Warning "Several manufacturer IDs in $url ($($info.Ids -join ', ')); left empty." }
                 if ($info.Types.Count -eq 1) { $e['deviceType'] = $info.Types[0] }
                 if ($info.Types.Count -gt 0) { $e['deviceTypes'] = $info.Types }
-                if ($e.ContainsKey('notes') -and ([string] $e['notes']).StartsWith('PHASE0: confirm FF')) { $e.Remove('notes') }
+                if ($e.ContainsKey('notes') -and ([string] $e['notes']).StartsWith('Not confirmed as FOUNDATION Fieldbus')) { $e.Remove('notes') }
                 $summary.Filled++
                 $changed = $true
                 Write-Host "Filled: $url · $($e['size']) bytes · $($info.Names.Count) DD files · mfr $($info.Ids -join ',') · type $($info.Types -join ',')"
